@@ -52,3 +52,15 @@
 /* On error page, this is the title for no internet connection */
 "NativeErrorPage.NoInternetConnection.TitleLabel.v131" = "Duket se ka një problem me lidhjen tuaj në internet.";
 
+/* Description of the error page when the app is unable to connect to the server and will show a wayback fallback. %@ is the app name (e.g. Firefox). */
+"NativeErrorPage.Wayback.Error.Description.v154" = "Sajti mund të jetë i zënë, ose i pakapshëm. Riprovoni më vonë. Nëse faqet e tjera s’do të ngarkohen, kontrolloni lidhjen tuaj Wi-Fi, ose celulare. %@ mundet edhe të kërkojë në Wayback Machine për një version më të hershëm të kësaj faqeje.";
+
+/* Button label allowing the user to retry searching the Wayback Machine after a failed attempt. */
+"NativeErrorPage.Wayback.Error.Retry.v154" = "Riprovo";
+
+/* Title of the error page when the app is unable to connect to the server and will show a wayback fallback. */
+"NativeErrorPage.Wayback.Error.Title.v154" = "S’arrihet të lidhet";
+
+/* Accessibility hint read by VoiceOver describing what happens when the 'Check for earlier version' button is clicked. */
+"NativeErrorPage.Wayback.Error.WaybackButtonA11yHint.v154" = "Kërkon në Wayback Machine për një version të arkivuar të kësaj faqeje.";
+
